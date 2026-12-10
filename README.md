@@ -6,9 +6,9 @@ Master's student specializing in Cloud Computing, focused on cloud infrastructur
 
 ### [BedrockOps](https://github.com/gargparth2003/bedrockops)
 
-AI model intelligence and FinOps platform for explainable Amazon Bedrock model recommendations, adaptive routing, inference cost optimization and cloud observability.
+Explainable AI model recommendation and routing platform featuring workload-specific cloud architecture, multi-objective optimization, inference FinOps and reliability engineering. The public application is simulation-only and does not invoke paid models.
 
-[Live application](https://bedrockops-parth.vercel.app) · Next.js · TypeScript · Amazon Bedrock architecture · FinOps · SRE
+[Live application](https://bedrockops-parth.vercel.app) · [Portfolio case study](https://parthgarg.vercel.app/projects/bedrockops) · Next.js · TypeScript · XYFlow · FinOps · SRE
 
 ### [CloudShift DB](https://github.com/gargparth2003/cloudshift-db)
 
